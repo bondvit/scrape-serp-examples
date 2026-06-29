@@ -1,0 +1,118 @@
+[
+  {
+    "query": "python programming",
+    "page": 1,
+    "organic": [
+      {
+        "position": 1,
+        "title": "Welcome to Python.org",
+        "url": "https://www.python.org/",
+        "displayed_url": "https://www.python.org",
+        "snippet": "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant ... Python has syntax that allows developers to write programs with fewer lines than some other programming languages. Python runs on an interpreter system, meaning ... Learn Python programming with AI tools . This course takes you from fundamentals to best practices using Codex CLI for serious development. Jul 23, 2024 — Welcome to Google's Python Class -- this is a free class for people with a little bit of programming experience who want to learn Python.",
+        "type": "organic"
+      },
+      {
+        "position": 2,
+        "title": "Python (programming language)",
+        "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+        "displayed_url": "https://en.wikipedia.org",
+        "snippet": "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant ...",
+        "type": "organic"
+      },
+      {
+        "position": 3,
+        "title": "What is Python? - Python Language Explained - AWS",
+        "url": "https://aws.amazon.com/what-is/python/",
+        "displayed_url": "https://www.python.org",
+        "snippet": "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant ... Python has syntax that allows developers to write programs with fewer lines than some other programming languages. Python runs on an interpreter system, meaning ... Learn Python programming with AI tools . This course takes you from fundamentals to best practices using Codex CLI for serious development. Jul 23, 2024 — Welcome to Google's Python Class -- this is a free class for people with a little bit of programming experience who want to learn Python.",
+        "type": "organic"
+      },
+      {
+        "position": 4,
+        "title": "Introduction to Python",
+        "url": "https://www.w3schools.com/python/python_intro.asp",
+        "displayed_url": "https://www.w3schools.com",
+        "snippet": "Python has syntax that allows developers to write programs with fewer lines than some other programming languages. Python runs on an interpreter system, meaning ...",
+        "type": "organic"
+      },
+      {
+        "position": 5,
+        "title": "Best Python Courses + Tutorials",
+        "url": "https://www.codecademy.com/catalog/language/python",
+        "displayed_url": "https://www.codecademy.com",
+        "snippet": "Learn Python programming with AI tools . This course takes you from fundamentals to best practices using Codex CLI for serious development.",
+        "type": "organic"
+      },
+      {
+        "position": 6,
+        "title": "Google's Python Class | Python Education",
+        "url": "https://developers.google.com/edu/python",
+        "displayed_url": "https://developers.google.com",
+        "snippet": "Jul 23, 2024 — Welcome to Google's Python Class -- this is a free class for people with a little bit of programming experience who want to learn Python.",
+        "type": "organic"
+      }
+    ],
+    "parse_confidence": 1,
+    "warnings": [],
+    "ads": [],
+    "people_also_ask": [
+      {
+        "question": "Is Python very hard to learn?",
+        "type": "people_also_ask"
+      },
+      {
+        "question": "What is basic Python programming?",
+        "type": "people_also_ask"
+      },
+      {
+        "question": "What is Python used for in programming?",
+        "type": "people_also_ask"
+      },
+      {
+        "question": "What are the 33 words in Python?",
+        "type": "people_also_ask"
+      }
+    ],
+    "knowledge_panel": null,
+    "related_searches": [
+      {
+        "query": "Python Programming book",
+        "type": "related_search"
+      },
+      {
+        "query": "Python programming examples",
+        "type": "related_search"
+      },
+      {
+        "query": "Python programming PDF",
+        "type": "related_search"
+      },
+      {
+        "query": "Python programming app",
+        "type": "related_search"
+      },
+      {
+        "query": "Python programming online",
+        "type": "related_search"
+      },
+      {
+        "query": "Python programming download",
+        "type": "related_search"
+      },
+      {
+        "query": "Python programming for beginners",
+        "type": "related_search"
+      },
+      {
+        "query": "Python programming code",
+        "type": "related_search"
+      }
+    ],
+    "organic_count": 6,
+    "ads_count": 0,
+    "paa_count": 4,
+    "related_count": 8,
+    "has_knowledge_panel": false,
+    "has_ai_overview": false
+  }
+]
